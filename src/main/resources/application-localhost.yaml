@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    username: ${H2_USERNAME:sa}
+    password: ${H2_PASSWORD:pwd}
+  jpa:
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+
+integrations:
+  kartverket:
+    host: ${KARTVERKET_HOST:https://ws.geonorge.no/kommuneinfo/v1}
